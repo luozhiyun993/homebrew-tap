@@ -1,10 +1,10 @@
 cask "moshot" do
-  version "0.1.0"
-  sha256 "bb751eacb226ffe637f27b9a0b582d955e79333f5ba0075707e771fbd359c42f"
+  version "0.2.0"
+  sha256 "a8059295afe4a31f73cc79d80c820d9f0edefca2a165d7cb0b1ba13be0e10041"
 
   url "https://github.com/luozhiyun993/MoShot/releases/download/v#{version}/MoShot-#{version}.zip"
   name "MoShot"
-  desc "Record a screen region to a GIF or MP4 ready for chat"
+  desc "Record a screen region to GIF or MP4, annotate screenshots, pin images"
   homepage "https://github.com/luozhiyun993/MoShot"
 
   livecheck do
