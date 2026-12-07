@@ -1,6 +1,6 @@
 cask "moshot" do
-  version "0.3.0"
-  sha256 "09581489b8a1231c531190d008ead57f44ec7b5760b6e7e341b27ce3c2bac157"
+  version "0.3.1"
+  sha256 "41c7877866fbbe7cbdb12d1807586679b392dfc124d46cbb7fb556b07e803994"
 
   url "https://github.com/luozhiyun993/MoShot/releases/download/v#{version}/MoShot-#{version}.zip"
   name "MoShot"
@@ -18,6 +18,7 @@ cask "moshot" do
 
   zap trash: [
     "~/Library/Application Support/MoShot",
+    "~/Library/Logs/MoShot",
     "~/Library/Preferences/io.github.luozhiyun993.moshot.plist",
   ]
 
