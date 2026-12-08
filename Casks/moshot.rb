@@ -1,6 +1,6 @@
 cask "moshot" do
-  version "0.3.1"
-  sha256 "41c7877866fbbe7cbdb12d1807586679b392dfc124d46cbb7fb556b07e803994"
+  version "0.3.2"
+  sha256 "96966be7cb2494e4f47042394fb96ea29d4a77ccc61c062450069c76e173b690"
 
   url "https://github.com/luozhiyun993/MoShot/releases/download/v#{version}/MoShot-#{version}.zip"
   name "MoShot"
