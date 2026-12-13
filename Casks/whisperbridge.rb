@@ -1,6 +1,6 @@
 cask "whisperbridge" do
-  version "0.1.1"
-  sha256 "48df061131c984cb5a449196ae6231e7cb2636b7a363fde885c20102b7ef9867"
+  version "0.1.2"
+  sha256 "0d38f1117692e58493e277cb4d7a4267dcb5030363d16bfdabb17d2eee501412"
 
   url "https://github.com/luozhiyun993/WhisperBridge/releases/download/v#{version}/WhisperBridge-#{version}.zip"
   name "WhisperBridge"
