@@ -1,6 +1,6 @@
 cask "moshot" do
-  version "0.3.3"
-  sha256 "61fcc7f7f26fcb79993f921308d349baa5f86ec5b9955952d6a3273c0db1f5f1"
+  version "0.3.4"
+  sha256 "d0d9252feac62f5690017dd1537b9265e83ea3119325cfc8ddba8ceded0ca422"
 
   url "https://github.com/luozhiyun993/MoShot/releases/download/v#{version}/MoShot-#{version}.zip"
   name "MoShot"
@@ -12,6 +12,7 @@ cask "moshot" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "MoShot.app"
