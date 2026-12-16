@@ -1,6 +1,6 @@
 cask "dailyarch" do
-  version "0.4.4"
-  sha256 "f3394935ecc68c9028dff65c97c1ed0c5a8e26887735aa2a662e5acebedf7b24"
+  version "0.5.0"
+  sha256 "01c656113a65bb296dbdb590be68a576042605679dfa48fba0a3bd49c9f832e5"
 
   url "https://github.com/luozhiyun993/homebrew-tap/releases/download/dailyarch-v#{version}/DailyArch-#{version}.zip"
   name "Daily Arch"
@@ -20,7 +20,8 @@ cask "dailyarch" do
   zap trash: "~/Library/Containers/dev.dailyarch.app"
 
   caveats <<~EOS
-    Daily Arch needs a Daily Arch server to connect to.
+    Daily Arch opens with a default server. You can change it to your own
+    Daily Arch server on the start page.
 
     Daily Arch is ad-hoc signed and not notarized, so macOS blocks the first launch.
     To allow it, run:
