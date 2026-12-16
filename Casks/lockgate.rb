@@ -1,6 +1,6 @@
 cask "lockgate" do
-  version "0.6.0"
-  sha256 "65dba54ef5ee463bd09c3dbb1031d461502a27e1eb0013e97f0e3cc59766af6b"
+  version "0.6.1"
+  sha256 "1ef27a2c8287d3416db11cefda22d677013aac08282debc4a60e56b0bf840b5a"
 
   url "https://github.com/luozhiyun993/lockgate/releases/download/v#{version}/Lockgate-#{version}-macOS-universal.dmg"
   name "Lockgate"
