@@ -1,6 +1,6 @@
 cask "dailyarch" do
-  version "0.6.0"
-  sha256 "c0388e2a7653bc62ff9a41bffb01700b5231be3a057b0b62fad4ec4c69ec6995"
+  version "0.6.1"
+  sha256 "62cb3d0cf6fb44b69dac4a57bfd9ace21ab478afe574437b090a3d6fc81ea2f6"
 
   url "https://github.com/luozhiyun993/homebrew-tap/releases/download/dailyarch-v#{version}/DailyArch-#{version}.zip"
   name "Daily Arch"
