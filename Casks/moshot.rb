@@ -1,6 +1,6 @@
 cask "moshot" do
-  version "0.3.4"
-  sha256 "d0d9252feac62f5690017dd1537b9265e83ea3119325cfc8ddba8ceded0ca422"
+  version "0.3.5"
+  sha256 "00494e010e3c1b4befed55ccf211ac54bf2ee3ae78653df939321122d6259f7f"
 
   url "https://github.com/luozhiyun993/MoShot/releases/download/v#{version}/MoShot-#{version}.zip"
   name "MoShot"
@@ -24,7 +24,7 @@ cask "moshot" do
   ]
 
   caveats <<~EOS
-    MoShot is ad-hoc signed and not notarized, so macOS blocks the first launch.
+    MoShot is self-signed and not notarized, so macOS blocks the first launch.
     To allow it, run:
       xattr -dr com.apple.quarantine "#{appdir}/MoShot.app"
   EOS
