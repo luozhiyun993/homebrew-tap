@@ -1,6 +1,6 @@
 cask "lockgate" do
-  version "0.6.1"
-  sha256 "1ef27a2c8287d3416db11cefda22d677013aac08282debc4a60e56b0bf840b5a"
+  version "0.7.0"
+  sha256 "b1d6cc06935e589ab437b3179b7113fee1470fc3af4401230bd9b02fc5c4ab2d"
 
   url "https://github.com/luozhiyun993/lockgate/releases/download/v#{version}/Lockgate-#{version}-macOS-universal.dmg"
   name "Lockgate"
@@ -12,6 +12,7 @@ cask "lockgate" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Lockgate.app"
